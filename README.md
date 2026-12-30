@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./banner.png" width="100%" alt="Ulil's Cosmic Universe"/>
+<img src="./Welcome to My Purple Universe.png" width="100%" alt="Ulil's Cosmic Universe"/>
 </div>
 
 # 🌌 Hi, I'm Ulil!
