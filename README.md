@@ -1,100 +1,126 @@
-&#x20;<div align="center">
+<div align="center">
 
-# Hi, I'm Ulil! 👋
+<!-- CUSTOM PIXEL BANNER -->
+<img src="./banner.png" width="100%" alt="Pixel Art Banner"/>
 
-### 🎓 Graphics & Multimedia Software Student at UTM
+# ✦ Welcome to My Digital Universe ✦
 
-<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B9CF4&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Exploring+Graphics+%26+Multimedia;Learning+and+Building+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=8B9CF4\&center=true\&vCenter=true\&width=550\&lines=Aspiring+Software+Developer;Exploring+Graphics+%26+Multimedia;Learning+and+Building+Every+Day)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1200&color=B8A9FF&center=true&vCenter=true&width=650&lines=HELLO+WORLD!;WELCOME+TO+MY+PROFILE;LEARNING+AND+EXPLORING;LET+THE+ADVENTURE+BEGIN" />
 
-<p>   \<img src="[https://img.shields.io/badge/Student-UTM-6366F1?style=for-the-badge](https://img.shields.io/badge/Student-UTM-6366F1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Year-1-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Year-1-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Field-Technology-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Field-Technology-0EA5E9?style=for-the-badge)" /> \</p>
+![Player](https://img.shields.io/badge/PLAYER-ulilmunjiat07-7965C1?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-ONLINE-9D8CFF?style=for-the-badge)
+![Visitors](https://komarev.com/ghpvc/?username=ulilmunjiat07&color=blueviolet&style=for-the-badge)
+
+🌙 ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ 🌙
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 👾 PLAYER PROFILE
 
-Hello! I'm **Ulil**, a first-year student pursuing **Graphics and Multimedia Software** at **Universiti Teknologi Malaysia (UTM)**.
+```yaml
+Username: ulilmunjiat07
+Current Mode: Learning and Exploring
+Mission: Keep learning and improving
+Adventure: In Progress
+```
 
-I'm passionate about technology, creative digital experiences, and software development. Currently, I'm exploring programming concepts and developing my technical skills through hands-on projects and continuous learning.
+Hi! Welcome to my little corner of GitHub.
 
-- 🎓 First Year Student at UTM
-- 💻 Currently learning C++ programming
-- 🌐 Exploring web development
-- 🎨 Interested in graphics and multimedia technologies
-- 🚀 Building projects to strengthen my programming skills
-- 📚 Always open to learning new technologies
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-<p> <img src="[https://skillicons.dev/icons?i=cpp,html,css](https://skillicons.dev/icons?i=cpp,html,css)" /> \</p>
-
-### Tools & Platforms
-
-<p>
-<img src="[https://skillicons.dev/icons?i=vscode,github,git](https://skillicons.dev/icons?i=vscode,github,git)" />
-</p>
+This is where I document my learning journey, explore new ideas and share my projects as I develop my technical skills.
 
 ---
 
-## 🎯 Research & Interests
-
-I'm interested in exploring different areas of technology, including:
-
-- Graphic Design and Digital Creativity
-- Multimedia Software Development
-- Software Engineering
-- Web Development
-- User Interface and User Experience (UI/UX)
-- Creative Digital Technologies
-
----
-
-## 🚀 Featured Projects
-
-### 🌐 Personal Portfolio Website
-
-A personal portfolio website created to showcase my profile, skills, and projects.
-
-**Technologies:** HTML, CSS, GitHub Pages
-
-### 💻 C++ Programming Practice
-
-A collection of programming exercises and practice activities developed while learning C++ fundamentals.
-
-**Technologies:** C++
-
----
-
-## 📊 GitHub Statistics
+## 🎒 SKILL INVENTORY
 
 <div align="center">
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api?username=ulilmunjiat07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=ulilmunjiat07\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />
+<!-- Update these icons to match your actual skills -->
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ulilmunjiat07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=ulilmunjiat07\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />
+<img src="https://skillicons.dev/icons?i=github&theme=dark"/>
+
+![Learning](https://img.shields.io/badge/LEARNING-IN_PROGRESS-7965C1?style=for-the-badge)
+
+![Creativity](https://img.shields.io/badge/CREATIVITY-EXPLORING-B8A9FF?style=for-the-badge)
+
+</div>
+
+---
+
+## 📜 QUEST LOG
+
+| Quest | Description | Status |
+|:---|:---|:---|
+| 🌱 Learning Journey | Developing new knowledge and skills | In Progress |
+| 💻 Programming | Exploring coding and problem-solving | In Progress |
+| ✨ Personal Portfolio | Building a digital portfolio | In Progress |
+
+<!-- Replace these with your actual projects -->
+
+---
+
+## 🌌 MY DIGITAL WORLD
+
+<div align="center">
+
+✧ Learn something new.
+
+✧ Explore creative ideas.
+
+✧ Build meaningful projects.
+
+✧ Improve one step at a time.
+
+</div>
+
+---
+
+## 📊 PLAYER STATISTICS
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ulilmunjiat07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161329&title_color=B8A9FF&icon_color=9D8CFF"/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ulilmunjiat07&layout=compact&theme=tokyonight&hide_border=true&bg_color=161329&title_color=B8A9FF"/>
 
 <br/>
 
-<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ulilmunjiat07&theme=tokyonight&hide_border=true&background=0D1117](https://github-readme-streak-stats.herokuapp.com/?user=ulilmunjiat07\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
+<img width="75%" src="https://streak-stats.demolab.com?user=ulilmunjiat07&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌠 CONTRIBUTION GALAXY
 
 <div align="center">
 
-<a href="[https://www.linkedin.com/in/ulil-munjiat-645919453](https://www.linkedin.com/in/ulil-munjiat-645919453)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ulilmunjiat07&bg_color=161329&color=B8A9FF&line=9D8CFF&point=FFFFFF&hide_border=true" width="100%"/>
 
-<a href="[https://www.instagram.com/xoulil/](https://www.instagram.com/xoulil/)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+</div>
 
-<a href="[https://github.com/ulilmunjiat07](https://github.com/ulilmunjiat07)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+---
+
+## 🐍 CONTRIBUTION QUEST
+
+<!-- Enable after configuring GitHub Actions
+
+<img src="https://raw.githubusercontent.com/ulilmunjiat07/ulilmunjiat07/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+-->
+
+🌙 Every contribution is another star in the sky.
+
+---
+
+## 💌 MULTIPLAYER CONNECTION
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-ulilmunjiat07-7965C1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ulilmunjiat07)
+
+<!-- Add LinkedIn link here -->
 
 </div>
 
@@ -102,11 +128,12 @@ A collection of programming exercises and practice activities developed while le
 
 <div align="center">
 
-### 💜 Learning Today, Creating Tomorrow.
+🌙 ⋆｡°✩ ⋆｡°✩ ⋆｡°✩ 🌙
 
-*Thank you for visiting my GitHub profile!*
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&pause=1500&color=B8A9FF&center=true&vCenter=true&width=500&lines=SAVE+POINT+REACHED;THANKS+FOR+VISITING;ADVENTURE+CONTINUES..." />
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6366F1,100:0D1117\&height=100\&section=footer)" />
+### ✦ Dream. Learn. Create. ✦
 
-\</div>
+<img src="https://capsule-render.vercel.app/api?type=pixel&color=7965C1&height=80&section=footer" width="100%"/>
 
+</div>
