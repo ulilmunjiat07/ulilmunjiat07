@@ -1,6 +1,6 @@
- <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:44318D,100:9B8ACB&height=200&section=header&text=Welcome%20to%20My%20Universe&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%"/>
+<div align="center">
+<img src="./banner.png" width="100%" alt="Ulil's Cosmic Universe"/>
+</div>
 
 # 🌌 Hi, I'm Ulil!
 
